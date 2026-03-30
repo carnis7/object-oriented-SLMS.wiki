@@ -32,3 +32,44 @@ _- object oriented approach used:_
 ***
 
 2. Class Diagram
+TO BE INSERTED
+
+***
+
+3. Pseudocode for the system:  
+When started, the program will initialize the database by creating an admin account, and adding a collection of books available.  
+
+There is a continuous loop, which will manage the 3 different access levels, demonstrating inheritance from a base class - the user. There will be 3 kinds of user, each of which has their own seperate service options.  
+
+-Librarians:  Used for librarians to manage the book records. They can add new books, update existing ones, or remove them from the system  
+
+-Members (secure login): Members must verify their credentials. Once logged in, the system refreshes the books' status (Available vs. Borrowed). It also prevents members from borrowing over 5 books.  
+
+-Search function: Users can search the books by title or author. Each book has it's own ID which can be used within the terminal rather than having to enter it's full name every time.  
+
+Here it is below:  
+--  
+_INITIALIZE Library_
+_CREATE Admin Librarian_
+_ADD Sample Members and Books_
+
+_LOOP.UNTIL choice IS "Exit"_
+    _PRINT Menu (1. Librarian, 2. Member, 3. Search...)_
+    _INPUT choice_
+    
+    _SWITCH choice_
+        _CASE 1: // Librarian_
+            _INPUT librarian_action (Add Book, Remove Book, etc.)_
+            _EXECUTE corresponding Library method_
+            
+        _CASE 2: // Member_
+            _IF login_member() IS TRUE_
+                _INPUT member_action (Issue, Return)_
+                _EXECUTE corresponding Library method_
+            _END IF_
+            
+        _CASE 3: _
+            _DISPLAY all books where is_available is TRUE_
+    _END SWITCH_
+_END LOOP  _
+--  
