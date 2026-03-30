@@ -6,11 +6,11 @@ Welcome to the object-oriented-SLMS wiki! On this page, information will be incl
 The Smart Library Management System will fulfil a set of functional and non-functional requirements.
 System Functions:
 
-_- allow members to log in to a secure account to view personal information on books borrowed._
-_- display a list of books available._
-_- allow members to search for books by author/title._
-_- allow members to borrow up to 5 books at a time, and return them._
-_- allow members reserve books that are currently borrowed._
+_- allow members to log in to a secure account to view personal information on books borrowed._  
+_- display a list of books available._  
+_- allow members to search for books by author/title._  
+_- allow members to borrow up to 5 books at a time, and return them._  
+_- allow members reserve books that are currently borrowed._  
 _- track a book's return by date, and possibly issue an overdue warning to members._
 
 functions for librarians:
