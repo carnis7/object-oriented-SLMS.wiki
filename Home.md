@@ -31,7 +31,7 @@ _- object oriented approach used:_
     _--- polymorphism allows a shared UI to display item types in different ways, depending on who is accessing data._
 ***
 
-2. Class Diagram  
+2. Class Diagram linked on sidebar. 
 
 
 ***
@@ -89,6 +89,6 @@ _LOOP UNTIL choice IS "Exit"_
     _CASE 3: _
 
       _DISPLAY all books where is_available is TRUE_  
-  ![alt](url)_END SWITCH_  
+_END SWITCH_  
 _END LOOP_  
 --  
